@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Заклади освіти України</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f6ff;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #1d4ed8;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #1e3a8a;
+        }
+
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+        }
+
+        .city {
+            color: #1d4ed8;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Заклади освіти України</h1>
+    <p>Школи та університети з різних міст</p>
+</header>
+
+<nav>
+    <a href="#kyiv">Київ</a>
+    <a href="#lviv">Львів</a>
+    <a href="#poltava">Полтава</a>
+</nav>
+
+<section id="kyiv">
+    <div class="card">
+        <h2>Київський політехнічний інститут</h2>
+        <p class="city">Місто: Київ</p>
+        <p>Один із найвідоміших технічних університетів України. Готує інженерів, програмістів та науковців.</p>
+    </div>
+</section>
+
+<section id="lviv">
+    <div class="card">
+        <h2>Львівський національний університет імені І. Франка</h2>
+        <p class="city">Місто: Львів</p>
+        <p>Класичний університет з великою історією. Має широкий вибір гуманітарних і природничих спеціальностей.</p>
+    </div>
+</section>
+
+<section id="poltava">
+    <div class="card">
+        <h2>Полтавський ліцей №1</h2>
+        <p class="city">Місто: Полтава</p>
+        <p>Сучасний ліцей із поглибленим вивченням математики та української мови. Активні учні та олімпіади.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Освітній сайт України</p>
+</footer>
+
+</body>
+</html>
